@@ -1,0 +1,119 @@
+html, body{
+    font-family: 'Nato Sans JP', sans-serif;
+    letter-spacing: 0.02rem;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+.header{
+    width: 100%;
+    background-color: #FFFFFF;
+    position: fixed; /*** ← fixedで固定 ***/
+    width: 100%; 
+    height: 60px; 
+    background: #9b9fa4; 
+    padding: 20px 60px; 
+    box-sizing: border-box;
+    top: 0; 
+    left: 0; 
+    display: flex; 
+    align-items: center;
+}
+
+.header_inner{
+    width: 100%;
+    padding: 0 48px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_inner .logo{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.header_inner .logo img{
+    width: 208px;
+}
+
+.header_inner .nav{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.header_inner .nav li{
+    font-family: 'Ubuntu', sans-serif;
+    list-style: none;
+    font-size: 1.1rem;
+    margin: 10px 0 6px;
+}
+
+.header_inner .nav li .icon{
+    width: 26px;
+}
+
+
+
+.articles{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;/*折り返す*/
+    gap: 24px;
+    margin: 48px;
+}
+
+.articles__article .thumbnail >img{
+    width: 100%;/*横幅をとるため設定*/
+}
+
+.articles__article{
+    width: calc((100% - 24px - 24px)/3);
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.articles__article span{
+    font-weight: 500;
+    font-size: 1.0rem;
+    text-align: justify;
+    margin-top: 10px;
+} 
+
+@media screen and (max-width:600px){
+    .articles{
+        gap: 16px; /*記事同士の余白を狭く*/
+        margin: 16px;
+    }
+
+    .articles__article{
+        width: calc((100% - 20px)/2); /*2列に調整*/
+        margin-top: 40px;
+    }
+
+    .articles__article span{
+        font-size: 0.8rem;
+        margin-top: 5px;
+        line-height: 1.3;
+    }
+}
+.archives{
+    margin: 60px auto 40px;
+}
+
+.aboutarticles{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin: 48px;
+    margin-top: 80px;
+}
+.favorite{
+    gap: 24px;
+    margin: 48px;
+}

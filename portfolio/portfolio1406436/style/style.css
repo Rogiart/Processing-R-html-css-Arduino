@@ -1,0 +1,306 @@
+@charset "UTF=8";
+ 
+html, body{
+    font-family: 'Nato Sans JP', sans-serif;
+    letter-spacing: 0.02rem;
+    margin: 0;
+    padding: 0;
+    color: #282828;
+}
+
+h1,h2,h3,h4,h5,h6{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+    color: #282828;
+    opacity: 1;
+}
+
+a:hover{
+    opacity: 0.5;
+}
+
+/*----------------
+    header
+----------------*/
+
+.header{
+    width: 100%;
+    background-color: #FFFFFF;
+    position: fixed; /*** ← fixedで固定 ***/
+    width: 100%; 
+    height: 60px; 
+    background: #9b9fa4; 
+    padding: 20px 60px; 
+    box-sizing: border-box;
+    top: 0; 
+    left: 0; 
+    display: flex; 
+    align-items: center;
+}
+
+.header_inner{
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_inner .logo{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.header_inner .logo img{
+    width: 208px;
+}
+
+.header_inner .nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 0;
+    margin: 0; 
+}
+
+.header_inner .nav li{
+    font-family: 'Ubuntu', sans-serif;
+    list-style: none;
+    font-size: 1.1rem;
+    margin: 10px 0 6px;
+}
+
+.header_inner .nav li .icon{
+    width: 26px;
+}
+
+
+/*----------------
+    main-image
+----------------*/
+.main-image{
+    height: 500px; /* 100vh を指定して、画面高さいっぱいに広げることも */
+    width: 100%;
+    background-image: url(img/richard-horvath-cPccYbPrF-A-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    /* 背景画像をスクロールさせた際に固定したい場合 */
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-image h1{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-400%);
+    padding:0;
+    margin:0;
+    font-size:30px;
+    color: black;
+}
+
+.main-image .main-image__text{
+    background-color: #FFFFFF;
+    max-width: 90%;
+    padding: 5px 10px;
+    box-sizing: border-box;
+}
+
+.main-image__text h2{
+    font-weight: 500;
+    font-size: 1.8rem;
+    line-height: 2.0rem;
+    color: black;
+}
+
+/*----------------
+  section-title
+----------------*/
+
+.section-title{
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+    color: #FA5817;
+    text-align: left;
+    padding: 10px 30px;
+    font-weight: 400;
+    font-size: 1.0rem;
+    text-align: center;
+    background-color: #000000;
+    color: #FFFFFF;
+    border-radius: 44px;
+}
+
+/*----------------
+  text-image
+----------------*/
+
+.text-image{
+    display: flex;
+    max-width: 897px; /*最大横幅*/
+    justify-content: space-between; /*両端揃え*/
+    gap: 15%; /*flexで並べた要素の間の余白*/
+    margin: 0 48px; /*スマホ版用に左右に余白を入れる*/
+}
+
+.text-image .text-image__text{
+    width: 100%; /*中身が潰れないようにするために設定*/
+    }
+
+.text-image .text-image__text h3{
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: rgb(66, 65, 137);
+}
+
+.text-image .text-image__text p{
+    line-height: 2.0;
+    font-weight: 400;
+    font-size: 1.1rem;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+
+.text-image .text-image__image{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.img-right{margin-left: auto; display:block;}
+
+.text-image .text-image__image > img{
+    width: 100%;
+}
+
+/*----------------
+  button
+----------------*/
+.button{
+    padding: 10px 30px;
+    font-weight: 400;
+    font-size: 1.0rem;
+    text-align: center;
+    background-color: rgb(66, 65, 137);
+    color: #FFFFFF;
+    border-radius: 44px;
+}
+
+/*----------------
+  about
+----------------*/
+.about{
+    margin: 80px auto 20px;
+}
+
+.about .section-title{
+    margin: 0 auto 40px;
+}
+
+/*----------------
+    articles
+----------------*/
+.articles{
+    display: flex;
+    justify-content: space-between;
+    flex-direction:row;
+    gap: 24px;
+    margin: 48px;
+    font-family: cursive,'Ado,Kenshi Yonezu';
+}
+
+.articles__article .thumbnail >img{
+    width: 50%;/*横幅をとるため設定*/
+}
+.thumbnail{
+    width:100%;
+}
+.articles__article{
+    width: calc((100% - 24px - 24px)/2);
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.articles__article span{
+    font-weight: 500;
+    font-size: 1.0rem;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+
+/*----------------
+    archives
+----------------*/
+.archives{
+    margin: 60px auto 40px;
+}
+.archives .favorite{
+    display: flex;
+    justify-content:space-around;
+    flex-direction: row;
+    gap: 24px;
+    margin: 48px;
+}
+.favorite .item{
+    width: calc((100% - 24px - 24px)/3);
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+
+/*----------------
+    GAME
+----------------*/
+
+.GAMES{
+    height: 500px,100vh; /* 100vh を指定して、画面高さいっぱいに広げることも */
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.GAMEarticle{
+    font-family: cursive,'About';
+}
+.GAME2{
+    height: 500px,100vh; /* 100vh を指定して、画面高さいっぱいに広げることも */
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*----------------
+    footer
+----------------*/
+
+.footer{
+    background-color: #9b9fa4;
+    width: 100%;
+    display: flex;
+    justify-content: center;/*中身を中央に*/
+    align-items: center; /*中身を中央に*/
+    margin-top: 6px;
+    color: #FFFFFF;
+}
+
+.footer span{
+    margin: 20px;
+    font-size: 0.7rem;
+}
